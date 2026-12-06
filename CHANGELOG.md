@@ -4,6 +4,41 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.2.0](https://github.com/sorinirimies/uniffi-bindgen-zig/compare/v0.1.1...v0.2.0) — 2026-12-06
+
+### ⚠️ Breaking changes
+
+- Support UniFFI 0.33 ([`f506c90`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/f506c90e584526d5736a609cba9bca153da99580))
+
+### ✨ Features
+
+- Support UniFFI 0.33 ([`f506c90`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/f506c90e584526d5736a609cba9bca153da99580))
+
+### 🧪 Tests
+
+- Re-vendor uniffi fixtures at v0.33.0 ([`ce90d2c`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/ce90d2c0cfa24171a4df82617fe852d17e78e1be))
+- Fix workflow parity filter ([`5a8c24e`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/5a8c24e1f48007e9eb25ab86dbb111520763d6a1))
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-05 ([`2fe720d`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/2fe720de1a9607b2ba78829b3dac7afe74118d55))
+- Nightly cargo update 2026-12-03 ([`413231a`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/413231a79a8ddb7c9b749ed22b22cbcf97d1edcd))
+- Nightly cargo update 2026-11-27 ([`6991ef9`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/6991ef97253476f7ae9662f2d8262b034a6fdbc8))
+- Nightly cargo update 2026-11-26 ([`56109a8`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/56109a8db185502cc6ed6608e2a06e2d5d21d918))
+- Nightly cargo update 2026-11-24 ([`e9ebbc1`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/e9ebbc1343733cf1996529f9e29e7f9994016665))
+- Nightly cargo update 2026-11-17 ([`f80bb90`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/f80bb9084d86dc547743e64f749f6aaefa898cc8))
+- Nightly cargo update 2026-11-14 ([`4b1a10e`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/4b1a10e2ff7ce3df8dea4b731308bc5bab9c04c7))
+- Nightly cargo update 2026-11-13 ([`81d1a3b`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/81d1a3b7ad95d469b58c5877668b4653d9fc9e45))
+- Nightly cargo update 2026-11-09 ([`f96c7d5`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/f96c7d5b19903ba0953e1fc9b0f03aca7504fc21))
+
+### 🔄 CI and release
+
+- Mirror-codeberg runs a nu script; workflow parity test ignores it ([`c06455d`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/c06455d254e8687b3e554c135072dd2f6e68cd76))
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`fd4c6a1`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/fd4c6a142ec0ec2607761f79bbb7f6d004c63f96))
+- Mirror the default branch and tags to Codeberg ([`910274f`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/910274f909bcf1b5db31c9a4e9bc67c114c99d24))
+- Move the nightly failure notice into scripts/ci/notify_failure.nu ([`522c225`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/522c225d13c54f02ce238ce9fc574c6901120236))
+- Open an issue when the nightly fails; fix header comment ([`68a174c`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/68a174c0a1e5e201e68b2c536565c3a30987a94a))
+
 ## [0.1.1](https://github.com/sorinirimies/uniffi-bindgen-zig/compare/v0.1.0...v0.1.1) — 2026-11-08
 
 ### 🐛 Bug fixes
