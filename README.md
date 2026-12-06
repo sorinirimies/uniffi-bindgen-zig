@@ -5,7 +5,7 @@
 [![Fuzz](https://github.com/sorinirimies/uniffi-bindgen-zig/actions/workflows/fuzz.yml/badge.svg)](https://github.com/sorinirimies/uniffi-bindgen-zig/actions/workflows/fuzz.yml)
 [![crates.io](https://img.shields.io/crates/v/uniffi-bindgen-zig.svg)](https://crates.io/crates/uniffi-bindgen-zig)
 
-Zig bindings generator for [UniFFI](https://mozilla.github.io/uniffi-rs/) 0.32.
+Zig bindings generator for [UniFFI](https://mozilla.github.io/uniffi-rs/) 0.33.
 
 Point it at a library built with UniFFI and it writes one Zig file per component, plus a
 shared runtime file. The generated code calls the scaffolding through its C ABI with
@@ -31,6 +31,7 @@ cargo install uniffi-bindgen-zig
 | uniffi-bindgen-zig | UniFFI | Zig |
 |---|---|---|
 | 0.1 | 0.32 | 0.17 |
+| 0.2 | 0.33 | 0.17 |
 
 A UniFFI minor version can change the FFI, so use the release that matches the `uniffi`
 version of the Rust library (a library built with another version fails at generation).
@@ -168,7 +169,7 @@ just check-all    # fmt, clippy, tests, docs, Nushell script tests
 just e2e          # generate the tour fixture's bindings and run its Zig test
 just fixtures     # uniffi's fixture suite: generate, compile, link (--only <lib>)
 just fuzz-zig     # fuzz the generated decoders
-just vendor-fixtures ~/uniffi-rs v0.32.2   # re-vendor uniffi's fixtures
+just vendor-fixtures ~/uniffi-rs v0.33.0   # re-vendor uniffi's fixtures
 just release-all 0.1.0                    # bump, changelog, tag, push to GitHub and Gitea
 ```
 
