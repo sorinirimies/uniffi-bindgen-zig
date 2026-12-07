@@ -4,6 +4,13 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.2.1](https://github.com/sorinirimies/uniffi-bindgen-zig/compare/v0.2.0...v0.2.1) — 2026-12-07
+
+### 📦 Dependencies
+
+- Update lockfiles (serde_json 1.0.157 security fix) ([`6ec2fba`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/6ec2fbabdc5f706bb26246a07c51cb2444c120b3))
+- Nightly cargo update 2026-12-07 ([`209de82`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/209de824230d80b38a4b3ca924b3dd9389e760ed))
+
 ## [0.2.0](https://github.com/sorinirimies/uniffi-bindgen-zig/compare/v0.1.1...v0.2.0) — 2026-12-06
 
 ### ⚠️ Breaking changes
