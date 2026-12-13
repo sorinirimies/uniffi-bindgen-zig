@@ -4,6 +4,19 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.2.2](https://github.com/sorinirimies/uniffi-bindgen-zig/compare/v0.2.1...v0.2.2) — 2026-12-13
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-12 ([`e60f13a`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/e60f13a30ffc40d46ad40cf599d28d804bd9981c))
+- Nightly cargo update 2026-12-11 ([`a4c9ae6`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/a4c9ae63d7314680de5318b0cede1b2faf1c0d38))
+- Nightly cargo update 2026-12-10 ([`e591b71`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/e591b71b492bfc8cd9a3b75b2a87ee05dac44006))
+- Nightly cargo update 2026-12-09 ([`f604d7d`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/f604d7dd483cc2357e58c07ff11b8310ab760324))
+
+### 🔧 Chores
+
+- **license:** Dual license under MIT OR Apache-2.0 ([`3e90591`](https://github.com/sorinirimies/uniffi-bindgen-zig/commit/3e90591251c23cce54389353567cde4f491e47ae))
+
 ## [0.2.1](https://github.com/sorinirimies/uniffi-bindgen-zig/compare/v0.2.0...v0.2.1) — 2026-12-07
 
 ### 📦 Dependencies
